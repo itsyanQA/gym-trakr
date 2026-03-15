@@ -3,9 +3,11 @@
 ## Project Structure
 
 - `client/` — React SPA (Vite + TypeScript)
+- `server/` — Express API (Node.js + TypeScript)
 
 ## Tech Stack
 
+### Client
 - **Framework:** React 19 with React Compiler enabled
 - **Build:** Vite 8
 - **Language:** TypeScript (strict mode)
@@ -14,13 +16,24 @@
 - **Styling:** SCSS (global reset in `src/index.scss`)
 - **SVGs:** vite-plugin-svgr (import as `?react`)
 
+### Server
+- **Runtime:** Node.js + TypeScript
+- **HTTP:** Express 5
+- **Logging:** Pino
+
 ## Development
 
 ```sh
+# Client
 cd client
 npm run dev      # Start dev server
 npm run build    # Type-check + production build
 npm run lint     # ESLint
+
+# Server
+cd server
+npm run dev      # Start dev server (ts-node-dev)
+npm run build    # Compile TypeScript
 ```
 
 ## Conventions
